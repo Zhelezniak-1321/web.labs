@@ -1,0 +1,70 @@
+.main {
+    max-height: 800px;
+    flex: 1 0 auto; 
+}
+
+.main__content {
+    margin-left: 34px;
+    width: 40%;
+    height: 41%;
+    display: grid;
+    gap: 16px;
+}
+
+.guides_by {
+    margin-top: 60%;
+    color: #000000;
+    font-size: 36px;
+    font-family: Playfair Display;
+    line-height: 50px;
+    width: 461px;
+}
+
+.main__text {
+    color: #7c7987;
+    font-size: 17px;
+    font-family: Mulish;
+    line-height: 30px;
+    width: 450px;
+    font-weight: 300;
+}
+
+.main__download {
+    width: 160px;
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+    background-color: #FB8F1D;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.main__download a {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    line-height: 55px;
+    text-align: center;
+    color: inherit;
+    text-decoration: none;
+    font-family: Inter;
+    font-weight: 600;
+}
+
+.main__download:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.in_line_elements {
+    display: flex;
+    max-height: 800;
+}
+
+.main_photo {
+    margin-top: 140px;
+    margin-left: 50px;
+}

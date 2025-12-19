@@ -1,0 +1,41 @@
+body {
+    font-family: "Playfair Display", "Inter", "Mulish";
+    color:#000000;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.page-wrapper {
+    transform: scale(0.84); 
+    transform-origin: top left; 
+    width: 119%; 
+    height: 119%;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container_1 {
+    margin: 0 auto;
+    max-width: 1206px;
+}
+
+a {
+    font-size: 16px;
+    font-family: Inter;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+li {
+    display: block;
+    margin-left: 0px;
+    padding-left: 0;
+}

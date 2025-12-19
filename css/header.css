@@ -1,0 +1,104 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.header_logo {
+    margin-top: 37px;
+    top: 22px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.inner_logo_circle {
+    fill: #FB8F1D;
+}
+
+.outer_logo_circle {
+    fill: #1ABE84;
+}
+
+.middle_logo_circle {
+    fill: #FFFFFF;
+}
+
+.header_nav-home a {
+    color: #000000;
+    margin-left: 0;
+    font-weight: 500;
+}
+
+.header_nav ul {
+    display: flex;
+    margin-top: 57px;
+    gap: 34px;
+    margin-left: 0;
+}
+
+.header_nav-item a {
+    color: #b8becd;
+}
+
+.menu_link.active {
+    color: black !important;
+}
+
+.menu_link:hover {
+    color: #fb8f1d;
+    transform: scale(1.05);
+    text-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.register_buttons {
+    font-size: 15px;
+    font-family: Inter;
+    text-decoration: none;
+}
+
+.registration_box {
+    margin-top: 25px;
+    gap: 18px;
+}
+
+.login, .register {
+    width: 130px;
+    height: 42px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+.login {
+    border: 1px solid #FB8F1D;
+    background-color: #FFFFFF;
+    color: #FB8F1D;
+}
+
+.register {
+    width: 132px;
+    height: 44px;
+    border: none;
+    background-color: #FB8F1D;
+    color: white;
+    margin-left: 15px; 
+}
+
+.login a, .register a {
+    color: inherit; 
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    line-height: 42px;
+    text-align: center;
+}
+
+.login:hover, .register:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}

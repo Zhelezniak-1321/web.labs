@@ -1,0 +1,124 @@
+.section3 {
+    padding: clamp(80px, 10vw, 146px) 5% clamp(100px, 12vw, 164px) 12%;
+    max-width: 100%;
+}
+
+.trending_stories {
+    font-size: clamp(24px, 4vw, 36px);
+    line-height: clamp(32px, 5vw, 50px);
+    width: clamp(200px, 50%, 600px);
+}
+
+.trending_stories_top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(20px, 10vw, 440px);
+    width: 100%;
+    margin-left: 0;
+    justify-content: space-between;
+}
+
+.view_all {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.view_all_text {
+    font-size: clamp(12px, 1.5vw, 17px);
+    line-height: clamp(24px, 3vw, 60px);
+    width: auto;
+    font-weight: 600;
+    color: #fb8f1d;
+}
+
+.arrow {
+    height: auto;
+    max-height: 9px;
+    width: auto;
+    margin-right: 0;
+}
+
+.blog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(10px, 2vw, 20px);
+}
+
+.blog_photo {
+    border-radius: 8px 8px 0 0;
+    width: 100%;
+    max-width: 300px;
+}
+
+.blog_text {
+    font-size: clamp(12px, 1.2vw, 15px);
+    line-height: clamp(20px, 2vw, 26px);
+    width: 100%;
+    max-width: 266px;
+    color: #7c7987;
+}
+
+.article_name {
+    font-size: clamp(16px, 1.5vw, 19px);
+    line-height: clamp(24px, 2.5vw, 30px);
+    width: 100%;
+    max-width: 250px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.read_more_btn {
+    font-size: clamp(12px, 1.2vw, 15px);
+    line-height: clamp(20px, 2vw, 28px);
+    width: 100%;
+    max-width: 266px;
+    color: #fb8f1d;
+    transition: all 0.3s ease;
+}
+
+.read_more_btn:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 480px) {
+    .trending_stories_top {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .blog {
+        flex-direction: column;
+    }
+    .blog_text, .article_name, .read_more_btn {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .trending_stories_top {
+        gap: 20px;
+    }
+    .blog {
+        gap: 15px;
+    }
+}
+@media (min-width: 1025px) and (max-width: 1920px) {
+    .trending_stories {
+        width: 50%;
+    }
+    .blog_text, .article_name, .read_more_btn {
+        max-width: 266px;
+    }
+}
+@media (min-width: 2560px) {
+    .trending_stories {
+        font-size: clamp(36px, 2vw, 48px);
+    }
+    .blog_text {
+        font-size: clamp(15px, 1.2vw, 18px);
+    }
+    .article_name {
+        font-size: clamp(19px, 1.5vw, 24px);
+    }
+}
