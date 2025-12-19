@@ -1,0 +1,2 @@
+.checkout-container { max-width: 500px; margin: 40px auto; padding: 20px; }
+.checkout-form textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; min-height: 80px; }
